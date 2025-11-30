@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head><title>Clientes</title></head>
+<body>
+  <h1>Clientes</h1>
+  <a href="{% url 'nuevo_cliente' %}">Nuevo Cliente</a>
+  <table border="1">
+    <tr><th>Nombre</th><th>Identificación</th><th>Correo</th><th>Acciones</th></tr>
+    {% for c in clientes %}
+    <tr>
+      <td>{{ c.nombre }} {{ c.apellido }}</td>
+      <td>{{ c.identificacion }}</td>
+      <td>{{ c.correo }}</td>
+      <td>
+        <a href="{% url 'editar_cliente' c.pk %}">Editar</a> |
+        <a href="{% url 'eliminar_cliente' c.pk %}">Eliminar</a>
+      </td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="4">No hay clientes</td></tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

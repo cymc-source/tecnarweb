@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><title>Eliminar Cliente</title></head>
+<body>
+  <h1>Eliminar Cliente</h1>
+  <p>¿Eliminar a {{ cliente }}?</p>
+  <form method="post">{% csrf_token %}
+    <button type="submit">Confirmar</button>
+  </form>
+  <a href="{% url 'lista_clientes' %}">Cancelar</a>
+</body>
+</html>

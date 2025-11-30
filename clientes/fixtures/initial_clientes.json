@@ -1,0 +1,15 @@
+[
+  {
+    "model": "clientes.cliente",
+    "pk": 1,
+    "fields": {
+      "nombre": "Carlos",
+      "apellido": "Moreno",
+      "cedula": "12345",
+      "email": "cymc@gmail.com",
+      "telefono": "2314",
+      "direccion": "cartagena",
+      "fecha_creacion": "2025-11-30T00:00:00Z"
+    }
+  }
+]
